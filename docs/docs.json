@@ -1,0 +1,46 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Obesity System Explorer",
+  "description": "A plain-language guide to exploring the Foresight obesity system map, creating persona profiles and examining HPB programme reach.",
+  "colors": {
+    "primary": "#0F766E",
+    "light": "#14B8A6",
+    "dark": "#115E59"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Start here",
+        "pages": ["index", "about-the-map", "getting-started"]
+      },
+      {
+        "group": "The four modes",
+        "pages": [
+          "modes/explore",
+          "modes/trace",
+          "modes/profile",
+          "modes/intervention"
+        ]
+      },
+      {
+        "group": "Create and manage profiles",
+        "pages": [
+          "personas/create-profile",
+          "personas/preparation-tools",
+          "personas/import-export"
+        ]
+      },
+      {
+        "group": "Help",
+        "pages": ["troubleshooting"]
+      }
+    ]
+  }
+}

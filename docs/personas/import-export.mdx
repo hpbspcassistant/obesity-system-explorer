@@ -1,0 +1,95 @@
+---
+title: "Import, save and share a profile"
+description: "Open a shared persona profile, make a reusable backup or save the map as an image."
+---
+
+Profiles save automatically in the browser where you create or import them.
+
+## Import a profile
+
+Choose the method available on your device.
+
+<Info>
+  Persona Mapper produces a block of profile information. The tool calls this format JSON. You do not need to understand or edit it—copy the complete block as provided.
+</Info>
+
+<Tabs sync={false}>
+  <Tab title="Copy and paste">
+    Use this method on HPB-managed laptops.
+
+    <Steps>
+      <Step title="Copy the profile information">
+        Copy from the opening `{` to the closing `}`. Do not include headings, review notes, the word “json” above the code or the backtick marks around it.
+      </Step>
+      <Step title="Open the import controls">
+        In Profile's **New profile** window, select **Import a profile someone sent you → Paste JSON**.
+
+        If another profile is open, select **Profile actions (•••) → Paste JSON**.
+      </Step>
+      <Step title="Paste and import">
+        Paste the copied information into the box, then select **Import**.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Import file">
+    Use this method if your device allows file downloads.
+
+    <Steps>
+      <Step title="Open the import controls">
+        In Profile's **New profile** window, select **Import a profile someone sent you**.
+
+        If another profile is open, select **Profile actions (•••)**.
+      </Step>
+      <Step title="Choose the file">
+        Select **Import file**, then choose the profile file.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+The imported profile is added to the persona menu. It does not replace the profile already open.
+
+## After importing
+
+<Note>
+  When you add a profile from Persona Mapper, the tool adds the connections between its included variables. Review them in Profile mode and remove any that do not fit the persona.
+</Note>
+
+A valid profile needs at least a name. If the profile information refers to variables or connections that are not present in the current map, the tool skips those marks and tells you what happened.
+
+<Accordion title="Manage several profiles">
+  The same browser can hold several persona profiles.
+
+  - Select the persona name at the bottom-left to switch profiles.
+  - Choose **New profile…** from that menu to add another one.
+  - Choose **Profile actions (•••) → Edit persona…** to change the current persona's name, details or characteristics.
+  - Choose **Profile actions (•••) → Delete profile…** to remove the current profile.
+
+  Deleting a profile cannot be undone. A reusable copy that you saved earlier is not affected and can be imported again.
+</Accordion>
+
+## Export a profile
+
+<Tabs sync={false}>
+  <Tab title="Reusable profile">
+    1. In Profile mode, choose the persona from the menu at the bottom-left.
+    2. Select **Export**.
+    3. Under **The profile**, choose the option ending in **as JSON**.
+
+    The downloaded profile file includes the persona name, details, characteristics, marked variables and marked connections. It can be imported into the tool again.
+  </Tab>
+
+  <Tab title="PNG picture">
+    Under **The picture**, choose **This view, as a PNG**.
+
+    - With **Marked only** off, the PNG shows the profile in the context of the full map.
+    - With **Marked only** on, the PNG shows only the marked profile.
+    - If several profiles are saved, **Every profile, as PNGs** creates one picture for each.
+
+    A PNG is only a picture. It cannot be imported back into the tool or edited as a profile. Save a reusable profile as well if you may need it again.
+  </Tab>
+</Tabs>
+
+<Warning>
+  Browser storage should not be your only copy. A profile may disappear if you use another browser or device, clear site data, close a private browsing window or delete the profile. Export important profiles using the **Reusable profile** option and store them somewhere appropriate for your work.
+</Warning>

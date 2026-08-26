@@ -1,0 +1,142 @@
+---
+title: "Build and map a persona with ChatGPT"
+description: "Use the optional Persona Builder and Persona Mapper before adding a persona profile to the tool."
+---
+
+HPB provides two optional GPTs in ChatGPT Enterprise:
+
+- **Persona Builder** develops one fictional persona story.
+- **Persona Mapper** turns the finished story into profile information that the tool can open.
+
+They are separate from the tool. You can also [create the profile directly in Profile mode](/personas/create-profile).
+
+## Request access
+
+Both GPTs require an invitation through HPB's ChatGPT Enterprise account. To request access, contact the **Strategic Planning & Collaborations team** using the contact details in the email that shared this guide.
+
+<Note>
+  Use Persona Builder first, then Persona Mapper. If you already have a finished persona story, go directly to Persona Mapper.
+</Note>
+
+## The complete workflow
+
+<Steps>
+  <Step title="Build one persona">
+    Give **Persona Builder** a starting idea, then review and refine its draft.
+  </Step>
+  <Step title="Finalise the story">
+    Tell Persona Builder **finalise**, then copy the clean persona it returns.
+  </Step>
+  <Step title="Map the persona">
+    Give the finalised persona to **Persona Mapper** in a separate ChatGPT conversation.
+  </Step>
+  <Step title="Check the first draft">
+    Review the characteristics, included variables and notable exclusions.
+  </Step>
+  <Step title="Add the profile to the tool">
+    Copy the profile information and use **Paste JSON** in Profile mode, or download and import the profile file.
+  </Step>
+  <Step title="Review the profile">
+    Check the coloured variables and connections against the persona story. Add or remove marks where needed.
+  </Step>
+</Steps>
+
+## Use the two GPTs
+
+<Tabs sync={false}>
+  <Tab title="Persona Builder">
+    Persona Builder develops **one fictional persona per conversation**. Start a new conversation for each persona.
+
+    Give it any starting idea. For example:
+
+    > Create a persona based on a 24-year-old who has recently started an office job in Singapore.
+
+    It fills in missing details and writes the complete persona under eight sections:
+
+    1. Snapshot
+    2. A typical day
+    3. Food
+    4. Movement
+    5. Work, time and money
+    6. Mind and motivation
+    7. Environment
+    8. Health outlook
+
+    Tell the GPT what to add, remove or correct. It updates the full persona while keeping unaffected parts stable.
+
+    Before finalising, check that the persona is internally consistent, concrete enough to picture a normal day, specific about food, movement, work and environment, and not already explaining the causes of the person's health outcomes.
+
+    When you are satisfied, send **finalise**. Persona Builder removes the labels and returns the same persona without rewriting it.
+
+    <Info>
+      **[grounded]** means a detail came from you or is directly supported by a reference available to the GPT. **[invented]** means the GPT filled in a missing detail for the fictional persona.
+
+      These labels describe where the detail came from, not how certain it is. The GPT uses Singapore population and health references to keep invented details plausible; this does not mean everyone in the same demographic behaves that way.
+    </Info>
+  </Tab>
+
+  <Tab title="Persona Mapper">
+    Persona Mapper creates:
+
+    1. **Characteristics** used by Intervention to decide which programmes may be relevant.
+    2. An **applicability map** of variables judged to be true of, or active in, the persona's life or body.
+
+    Paste or attach the complete finalised persona. If the story is too thin, the GPT may ask about food, movement, work, environment or health before mapping it.
+
+    Persona Mapper first lists the variables it included and notable variables it left out. Check this list before importing anything.
+
+    The Mapper checks each variable's stored definition, not only its name. This matters because some names describe an industry or society-wide influence rather than a person's behaviour.
+
+    It then creates a block of profile information containing the persona details, characteristics and variables. The tool calls this format JSON, but you do not need to understand or edit it.
+
+    Connections are not listed. When the profile is added, the tool adds the map connections between the included variables for you to review.
+  </Tab>
+</Tabs>
+
+## Add the profile to the tool
+
+<Tip>
+  HPB-managed laptops may prevent file downloads. Use **Paste JSON** instead; a downloaded file is not required.
+</Tip>
+
+<Tabs sync={false}>
+  <Tab title="Copy and paste">
+    Use this method on HPB-managed laptops.
+
+    <Steps>
+      <Step title="Copy the profile information">
+        In Persona Mapper, copy from the first `{` to the final `}`. Do not include the review list or other explanation. You do not need to edit what you copy.
+      </Step>
+      <Step title="Open Paste JSON">
+        In Profile mode, select **Import a profile someone sent you → Paste JSON**. If another profile is open, select **Profile actions (•••) → Paste JSON**.
+      </Step>
+      <Step title="Paste and import">
+        Paste the copied information into the box and select **Import**. The persona appears in the persona menu.
+      </Step>
+    </Steps>
+  </Tab>
+
+  <Tab title="Import file">
+    Use this method if your device allows file downloads.
+
+    <Steps>
+      <Step title="Download the profile file">
+        Download the file provided by Persona Mapper.
+      </Step>
+      <Step title="Open the import controls">
+        In Profile mode, select **Import a profile someone sent you**. If another profile is open, select **Profile actions (•••)**.
+      </Step>
+      <Step title="Choose the file">
+        Select **Import file**, then choose the downloaded profile file.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## Review the first draft
+
+<Check>
+  Persona Mapper produces a first draft, not a final judgement. Check that every included variable is supported, nothing clearly stated is missing, no unstated detail was assumed, the characteristics are accurate and the automatically added connections fit the persona.
+</Check>
+
+After importing, select **Review** in Profile mode to see all variables and connections together. The profile saves automatically in that browser; [save a reusable copy](/personas/import-export) when you need a backup or want to share it.
