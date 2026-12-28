@@ -15,7 +15,7 @@ from pathlib import Path
 
 import openpyxl
 
-ROOT = Path(r"C:\Users\User\Desktop\NUS\HPB internship\Obesity\Obesity Systems Explorer v2")
+ROOT = Path(__file__).resolve().parents[2]
 EDGE_XLSX = ROOT / "obesity_system_map_complete_edge_geometry.xlsx"
 NODE_XLSX = ROOT / "obesity_system_map_nodes_connections_with_box_boundaries.xlsx"
 EDGES_SVG = ROOT / "obesity_map_edges_only.svg"
@@ -385,7 +385,7 @@ widths = [b["w"] for b in boxes.values()]
 heights = [b["h"] for b in boxes.values()]
 print(f"   box width  {min(widths):.1f}–{max(widths):.1f}")
 print(f"   box height {min(heights):.1f}–{max(heights):.1f}")
-for c in clusters_out:
+for c in types_out:
     print(f"   {c['name']:16} {c['swatch']}  n={c['nodeCount']}")
 
 print("\nrole distribution:", Counter(p["role"] for p in paths_out))
