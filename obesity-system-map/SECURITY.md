@@ -26,5 +26,5 @@ runtime application. A full dependency audit currently passes as well.
 
 ## Reporting
 
-Replace this section with the deployment owner's security and privacy contact
-before public release.
+Email security or privacy concerns to hpbspcassistant@gmail.com, a shared
+account used by the division. Do not include personal or health data.
